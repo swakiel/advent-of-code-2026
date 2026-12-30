@@ -1,5 +1,5 @@
 # --- Part 1 ---
-f = open("test1.txt", "r")
+f = open("input.txt", "r")
 grid = [line.strip() for line in f]
 
 height = len(grid)
